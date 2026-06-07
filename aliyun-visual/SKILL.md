@@ -9,6 +9,7 @@ requires:
 # 阿里云百炼视觉模型全栈 (aliyun-visual)
 
 > 覆盖阿里云百炼所有视觉生成模型的 API 调用指南，包括图像和视频两大类。
+> **最新更新：2026-06-08** — 新增万相2.7系列API参考、万相-数字人、爱诗（PixVerse）、Vidu、可灵系列
 
 ---
 
@@ -780,3 +781,25 @@ rsp = ImageGeneration.call(
 | 🆕 文生视频（Wan 2.7） | https://help.aliyun.com/zh/model-studio/text-to-video-guide | 2026-05 |
 | 🆕 图生视频（Wan 2.7） | https://help.aliyun.com/zh/model-studio/wan-image-to-video-guide | 2026-05 |
 | 🆕 参考生视频（Wan 2.7） | https://help.aliyun.com/zh/model-studio/video-to-video-guide | 2026-05 |
+| 🆕 万相2.7-图生视频 API | https://help.aliyun.com/zh/model-studio/image-to-video-general-api-reference | 🆕 2026-06 |
+| 🆕 万相2.7-文生视频 API | https://help.aliyun.com/zh/model-studio/text-to-video-api-reference | 🆕 2026-06 |
+| 🆕 万相2.7-参考生视频 API | https://help.aliyun.com/zh/model-studio/wan-video-to-video-api-reference | 🆕 2026-06 |
+| 🆕 万相2.7-视频编辑 API | https://help.aliyun.com/zh/model-studio/wan-video-editing-api-reference | 🆕 2026-06 |
+| 🔄 万相-图生动作 API | https://help.aliyun.com/zh/model-studio/wan-animate-move-api | 🆕 2026-06（URL变更） |
+| 🔄 万相-视频换人 API | https://help.aliyun.com/zh/model-studio/wan-animate-mix-api | 🆕 2026-06（URL变更） |
+| 🆕 万相-数字人 | https://help.aliyun.com/zh/model-studio/wan-s2v-overview/ | 🆕 2026-06 |
+| 🆕 图生舞蹈视频 AnimateAnyone | https://help.aliyun.com/zh/model-studio/animateanyone-quick-start/ | 🆕 2026-06 |
+| 🆕 图生唱演视频 EMO | https://help.aliyun.com/zh/model-studio/emo-quick-start/ | 🆕 2026-06 |
+| 🆕 图生播报视频 LivePortrait | https://help.aliyun.com/zh/model-studio/liveportrait-quick-start/ | 🆕 2026-06 |
+| 🆕 视频口型替换 VideoRetalk | https://help.aliyun.com/zh/model-studio/videoretalk/ | 🆕 2026-06 |
+| 🆕 图生表情包 Emoji | https://help.aliyun.com/zh/model-studio/emoji-quick-start/ | 🆕 2026-06 |
+| 🆕 视频风格重绘 | https://help.aliyun.com/zh/model-studio/video-style-transform-api-reference | 🆕 2026-06 |
+| 🆕 爱诗-文生视频 | https://help.aliyun.com/zh/model-studio/pixverse-text-to-video-api-reference | 🆕 2026-06 |
+| 🆕 爱诗-图生视频-基于首帧 | https://help.aliyun.com/zh/model-studio/pixverse-image-to-video-api-reference | 🆕 2026-06 |
+| 🆕 爱诗-图生视频-基于首尾帧 | https://help.aliyun.com/zh/model-studio/pixverse-keyframe-to-video-api-reference | 🆕 2026-06 |
+| 🆕 爱诗-参考生视频 | https://help.aliyun.com/zh/model-studio/pixverse-reference-to-video-api-reference | 🆕 2026-06 |
+| 🆕 可灵-视频生成 | https://help.aliyun.com/zh/model-studio/kling-video-generation-api-reference/ | 🆕 2026-06 |
+| 🆕 Vidu-文生视频 | https://help.aliyun.com/zh/model-studio/vidu-text-to-video-api-reference | 🆕 2026-06 |
+| 🆕 Vidu-图生视频-基于首帧 | https://help.aliyun.com/zh/model-studio/vidu-image-to-video-api-reference | 🆕 2026-06 |
+| 🆕 Vidu-图生视频-基于首尾帧 | https://help.aliyun.com/zh/model-studio/vidu-keyframe-to-video-api-reference | 🆕 2026-06 |
+| 🆕 Vidu-参考生视频 | https://help.aliyun.com/zh/model-studio/vidu-reference-to-video-api-reference | 🆕 2026-06 |

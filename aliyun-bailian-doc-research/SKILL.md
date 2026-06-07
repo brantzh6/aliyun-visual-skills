@@ -15,8 +15,8 @@ metadata:
 
 # 阿里云百炼文档研究 — 抓取与更新指南
 
-**版本**: v4.7
-**更新时间**: 2026-06-01
+**版本**: v4.8
+**更新时间**: 2026-06-08
 **适用场景**: 抓取阿里云百炼平台最新文档，生成结构化的本地 SKILL.md 文档
 
 ---
@@ -195,13 +195,48 @@ web_fetch(url="https://help.aliyun.com/zh/model-studio/video-generate-edit-model
 web_fetch(url="https://help.aliyun.com/zh/model-studio/text-to-video-guide", maxChars=20000)        # 文生视频 (Wan 2.7)
 web_fetch(url="https://help.aliyun.com/zh/model-studio/wan-image-to-video-guide", maxChars=20000)  # 图生视频 (Wan 2.7)
 web_fetch(url="https://help.aliyun.com/zh/model-studio/image-to-video-first-and-last-frames-guide", maxChars=20000)  # 首尾帧
+web_fetch(url="https://help.aliyun.com/zh/model-studio/image-to-video-guide", maxChars=15000)       # 🆕 图生视频-基于首帧 (NEW)
 web_fetch(url="https://help.aliyun.com/zh/model-studio/video-to-video-guide", maxChars=20000)       # 参考生视频 (Wan 2.7)
 # ⚠️ 双导航陷阱：video-generate-edit-model/ (用户指南) 只展示 Wan 2.7 ≠ HappyHorse 已废弃
 # 必须通过 API 参考侧边栏 /zh/model-studio/get-api-key 确认 HappyHorse 是否仍在
 
+# 🆕 API 参考侧边栏新增链接（API参考页面：/zh/model-studio/get-api-key）
+# 以下 URL 在 API 参考侧边栏中可找到，用于补充抓取
+# 图像生成 API 参考
+web_fetch(url="https://help.aliyun.com/zh/model-studio/qwen-mt-image-api", maxChars=10000)          # 🆕 千问-图像翻译
+web_fetch(url="https://help.aliyun.com/zh/model-studio/text-to-image-v2-api-reference", maxChars=10000)  # 🆕 万相-文生图V2
+web_fetch(url="https://help.aliyun.com/zh/model-studio/text-to-image-api-reference", maxChars=10000)    # 🆕 万相-文生图V1
+web_fetch(url="https://help.aliyun.com/zh/model-studio/outfitanyone/", maxChars=10000)              # 🆕 AI试衣OutfitAnyone
+web_fetch(url="https://help.aliyun.com/zh/model-studio/facechain-portrait-generation/", maxChars=10000)  # 🆕 人物写真FaceChain
+web_fetch(url="https://help.aliyun.com/zh/model-studio/wordart-quick-start/", maxChars=10000)       # 🆕 创意文字WordArt锦书API
+web_fetch(url="https://help.aliyun.com/zh/model-studio/kling-image-generation-api-reference", maxChars=10000)  # 🆕 可灵-图像生成
+# 视频生成 API 参考
+web_fetch(url="https://help.aliyun.com/zh/model-studio/image-to-video-general-api-reference", maxChars=10000)  # 🆕 万相2.7-图生视频
+web_fetch(url="https://help.aliyun.com/zh/model-studio/text-to-video-api-reference", maxChars=10000)         # 🆕 万相2.7-文生视频
+web_fetch(url="https://help.aliyun.com/zh/model-studio/wan-video-to-video-api-reference", maxChars=10000)    # 🆕 万相2.7-参考生视频
+web_fetch(url="https://help.aliyun.com/zh/model-studio/wan-video-editing-api-reference", maxChars=10000)     # 🆕 万相2.7-视频编辑
+# 角色动画/数字人 API 参考
+web_fetch(url="https://help.aliyun.com/zh/model-studio/wan-s2v-overview/", maxChars=10000)          # 🆕 万相-数字人
+web_fetch(url="https://help.aliyun.com/zh/model-studio/animateanyone-quick-start/", maxChars=10000)  # 🆕 图生舞蹈视频-AnimateAnyone
+web_fetch(url="https://help.aliyun.com/zh/model-studio/emo-quick-start/", maxChars=10000)           # 🆕 图生唱演视频-EMO
+web_fetch(url="https://help.aliyun.com/zh/model-studio/liveportrait-quick-start/", maxChars=10000)  # 🆕 图生播报视频-LivePortrait
+web_fetch(url="https://help.aliyun.com/zh/model-studio/videoretalk/", maxChars=10000)              # 🆕 视频口型替换-VideoRetalk
+web_fetch(url="https://help.aliyun.com/zh/model-studio/emoji-quick-start/", maxChars=10000)         # 🆕 图生表情包视频-Emoji
+web_fetch(url="https://help.aliyun.com/zh/model-studio/video-style-transform-api-reference", maxChars=10000)  # 🆕 视频风格重绘
+# 第三方视频模型 API 参考
+web_fetch(url="https://help.aliyun.com/zh/model-studio/pixverse-text-to-video-api-reference", maxChars=10000)  # 🆕 爱诗-文生视频
+web_fetch(url="https://help.aliyun.com/zh/model-studio/pixverse-image-to-video-api-reference", maxChars=10000)  # 🆕 爱诗-图生视频-基于首帧
+web_fetch(url="https://help.aliyun.com/zh/model-studio/pixverse-keyframe-to-video-api-reference", maxChars=10000)  # 🆕 爱诗-图生视频-基于首尾帧
+web_fetch(url="https://help.aliyun.com/zh/model-studio/pixverse-reference-to-video-api-reference", maxChars=10000)  # 🆕 爱诗-参考生视频
+web_fetch(url="https://help.aliyun.com/zh/model-studio/kling-video-generation-api-reference/", maxChars=10000)  # 🆕 可灵-视频生成
+web_fetch(url="https://help.aliyun.com/zh/model-studio/vidu-text-to-video-api-reference", maxChars=10000)  # 🆕 Vidu-文生视频
+web_fetch(url="https://help.aliyun.com/zh/model-studio/vidu-image-to-video-api-reference", maxChars=10000)  # 🆕 Vidu-图生视频-基于首帧
+web_fetch(url="https://help.aliyun.com/zh/model-studio/vidu-keyframe-to-video-api-reference", maxChars=10000)  # 🆕 Vidu-图生视频-基于首尾帧
+web_fetch(url="https://help.aliyun.com/zh/model-studio/vidu-reference-to-video-api-reference", maxChars=10000)  # 🆕 Vidu-参考生视频
+
 # 🆕 角色动画（新增类别）
-web_fetch(url="https://help.aliyun.com/zh/model-studio/wan-animate-move", maxChars=15000)           # 🆕 动作迁移
-web_fetch(url="https://help.aliyun.com/zh/model-studio/wan-animate-mix", maxChars=15000)            # 🆕 视频角色替换
+web_fetch(url="https://help.aliyun.com/zh/model-studio/wan-animate-move-api", maxChars=15000)       # 🆕 动作迁移（URL变更）
+web_fetch(url="https://help.aliyun.com/zh/model-studio/wan-animate-mix-api", maxChars=15000)        # 🆕 视频角色替换（URL变更）
 
 # 3D模型生成 🆕
 web_fetch(url="https://help.aliyun.com/zh/model-studio/tripo-3d-generation-guide", maxChars=15000)
@@ -376,6 +411,24 @@ browser_navigate(url) → browser_console("document.querySelector('main').innerT
 
 **总计：约 95+ 个文件**
 
+### 🆕 v4.8 变更（2026-06-08）
+
+| 变更类型 | 内容 | 说明 |
+|---------|------|------|
+| 🆕 视频生成子页面 | image-to-video-guide | 新增"图生视频-基于首帧"独立子页面（Wan 2.6/2.5/2.2 i2v 系列） |
+| 🔄 URL 变更 | wan-animate-move → wan-animate-move-api | 角色动画 API 参考 URL 变更 |
+| 🔄 URL 变更 | wan-animate-mix → wan-animate-mix-api | 角色替换 API 参考 URL 变更 |
+| 🆕 API 参考 | 千问-图像翻译 | 新增 qwen-mt-image-api |
+| 🆕 API 参考 | 万相-文生图V1/V2 | 新增 text-to-image-v2-api-reference, text-to-image-api-reference |
+| 🆕 API 参考 | AI试衣/人物写真/创意文字 | 新增 outfitanyone, facechain-portrait-generation, wordart-quick-start |
+| 🆕 API 参考 | 可灵-图像生成 | 新增 kling-image-generation-api-reference |
+| 🆕 API 参考 | 万相2.7 系列 API | 新增 image-to-video-general, text-to-video, wan-video-to-video, wan-video-editing |
+| 🆕 API 参考 | 万相-数字人 | 新增 wan-s2v-overview |
+| 🆕 API 参考 | 数字人系列 | 新增 AnimateAnyone, EMO, LivePortrait, VideoRetalk, Emoji, 视频风格重绘 |
+| 🆕 API 参考 | 爱诗（PixVerse） | 新增 t2v, i2v(首帧), i2v(首尾帧), r2v 四个 API 参考 |
+| 🆕 API 参考 | 可灵-视频生成 | 新增 kling-video-generation-api-reference |
+| 🆕 API 参考 | Vidu | 新增 t2v, i2v(首帧), i2v(首尾帧), r2v 四个 API 参考 |
+
 ### 🆕 v4.7 变更（2026-06-01）
 
 | 变更类型 | 内容 | 说明 |
@@ -467,6 +520,14 @@ browser_navigate(url) → browser_console("document.querySelector('main').innerT
 ---
 
 ## 🔧 实战经验（从实际更新中积累）
+
+### 2026-06-08 周更发现
+
+1. **图生视频-基于首帧独立页面**：video-generate-edit-model/ 导航新增独立子页面 `image-to-video-guide`（图生视频-基于首帧），专门介绍 Wan 2.6/2.5/2.2 i2v 系列模型的基于首帧生成能力，包括多镜头叙事、声画同步、无声视频等核心功能。
+2. **角色动画 API URL 变更**：`wan-animate-move` → `wan-animate-move-api`，`wan-animate-mix` → `wan-animate-mix-api`，页面标题也变为"万相-图生动作"和"万相-视频换人"。
+3. **API 参考侧边栏大幅扩展**：新增大量 API 参考链接，涵盖千问-图像翻译、万相文生图V1/V2、AI试衣OutfitAnyone、人物写真FaceChain、创意文字WordArt、可灵-图像生成、万相2.7系列API（图生视频/文生视频/参考生视频/视频编辑）、万相-数字人、AnimateAnyone/EMO/LivePortrait/VideoRetalk/Emoji等数字人系列、爱诗（PixVerse）全系列、可灵-视频生成、Vidu全系列。
+4. **HappyHorse-图生视频 API 参考页面重命名**：侧边栏标题从"HappyHorse-图生视频"变为"HappyHorse-图生视频-基于首帧"（URL不变）。
+5. **文本生成页面更新**：text-generation-model/ 页面更新日期变更为 2026-06-04 19:32:47，新增 qwen3.7-max-preview 模型（1M上下文，64k最大输出，256k思考预算）。
 
 ### 2026-06-01 周更发现
 

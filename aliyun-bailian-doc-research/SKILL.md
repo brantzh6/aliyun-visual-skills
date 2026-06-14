@@ -15,8 +15,8 @@ metadata:
 
 # 阿里云百炼文档研究 — 抓取与更新指南
 
-**版本**: v4.8
-**更新时间**: 2026-06-08
+**版本**: v4.9
+**更新时间**: 2026-06-15
 **适用场景**: 抓取阿里云百炼平台最新文档，生成结构化的本地 SKILL.md 文档
 
 ---
@@ -242,7 +242,7 @@ web_fetch(url="https://help.aliyun.com/zh/model-studio/wan-animate-mix-api", max
 web_fetch(url="https://help.aliyun.com/zh/model-studio/tripo-3d-generation-guide", maxChars=15000)
 
 # 🆕 模型调优
-web_fetch(url="https://help.aliyun.com/zh/model-studio/wan-video-generation-finetune-guide", maxChars=15000)
+web_fetch(url="https://help.aliyun.com/zh/model-studio/wan-image-generation-finetune-guide", maxChars=15000)
 
 # 🆕 客户端接入文档
 web_fetch(url="https://help.aliyun.com/zh/model-studio/openclaw", maxChars=10000)
@@ -252,6 +252,7 @@ web_fetch(url="https://help.aliyun.com/zh/model-studio/opencode", maxChars=10000
 web_fetch(url="https://help.aliyun.com/zh/model-studio/cursor", maxChars=10000)          # 🆕 Cursor
 web_fetch(url="https://help.aliyun.com/zh/model-studio/codex", maxChars=10000)           # 🆕 Codex
 web_fetch(url="https://help.aliyun.com/zh/model-studio/qwen-code", maxChars=10000)       # 🆕 Qwen Code
+web_fetch(url="https://help.aliyun.com/zh/model-studio/qwenpaw", maxChars=10000)          # 🆕 QwenPaw（原 CoPaw）
 web_fetch(url="https://help.aliyun.com/zh/model-studio/cherry-studio", maxChars=10000)   # 🆕 Cherry Studio
 web_fetch(url="https://help.aliyun.com/zh/model-studio/chatbox", maxChars=10000)         # 🆕 Chatbox
 web_fetch(url="https://help.aliyun.com/zh/model-studio/cline", maxChars=10000)           # 🆕 Cline
@@ -411,6 +412,14 @@ browser_navigate(url) → browser_console("document.querySelector('main').innerT
 
 **总计：约 95+ 个文件**
 
+### 🆕 v4.9 变更（2026-06-15）
+
+| 变更类型 | 内容 | 说明 |
+|---------|------|------|
+| 🆕 客户端工具 | QwenPaw（原 CoPaw） | 新增 AgentScope 团队开源的 AI 助手接入文档，支持 Token Plan/Coding Plan/按量计费 |
+| 🔄 URL 变更 | wan-video-generation-finetune-guide → wan-image-generation-finetune-guide | 图像生成模型调优页面 URL 变更 |
+| 🆕 语言模型 | qwen3.7-max-2026-06-08 | 新增 qwen3.7-max 版本化模型（1M上下文，64k输出，256k思考预算） |
+
 ### 🆕 v4.8 变更（2026-06-08）
 
 | 变更类型 | 内容 | 说明 |
@@ -520,6 +529,13 @@ browser_navigate(url) → browser_console("document.querySelector('main').innerT
 ---
 
 ## 🔧 实战经验（从实际更新中积累）
+
+### 2026-06-15 周更发现
+
+1. **QwenPaw 新增**：/zh/model-studio/qwenpaw 新增客户端接入文档（更新于 2026-06-11），QwenPaw（原 CoPaw）是 AgentScope 团队开源的个人 AI 助手，支持本地或云端部署，可通过 Token Plan 团队版、Coding Plan 或按量计费接入百炼。
+2. **图像生成模型调优 URL 变更**：导航中"图像生成模型调优"的 URL 从 `wan-video-generation-finetune-guide` 变更为 `wan-image-generation-finetune-guide`。
+3. **qwen3.7-max-2026-06-08 新增**：文本生成页面（2026-06-12 更新）新增 qwen3.7-max-2026-06-08 版本化模型。
+4. **文本生成页推荐模型表新增 qwen3.7-max**：对标 GPT-5.5、Claude Opus 4.7、Gemini 3.1 Pro（高能力档）。
 
 ### 2026-06-08 周更发现
 

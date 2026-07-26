@@ -15,8 +15,8 @@ metadata:
 
 # 阿里云百炼文档研究 — 抓取与更新指南
 
-**版本**: v4.9
-**更新时间**: 2026-06-15
+**版本**: v5.0
+**更新时间**: 2026-07-27
 **适用场景**: 抓取阿里云百炼平台最新文档，生成结构化的本地 SKILL.md 文档
 
 ---
@@ -262,6 +262,9 @@ web_fetch(url="https://help.aliyun.com/zh/model-studio/kilo-cli", maxChars=10000
 web_fetch(url="https://help.aliyun.com/zh/model-studio/first-call-to-image-and-video-api", maxChars=10000)  # 🆕 Postman
 web_fetch(url="https://help.aliyun.com/zh/model-studio/dify", maxChars=10000)            # 🆕 Dify
 web_fetch(url="https://help.aliyun.com/zh/model-studio/more-tools", maxChars=10000)      # 🆕 更多工具
+
+# 🆕 模型列表页（重要）
+web_fetch(url="https://help.aliyun.com/zh/model-studio/models", maxChars=20000)          # 模型大全（最新）
 ```
 
 ### 第 2 步：提取关键信息
@@ -412,6 +415,24 @@ browser_navigate(url) → browser_console("document.querySelector('main').innerT
 
 **总计：约 95+ 个文件**
 
+### 🆕 v5.0 变更（2026-07-27）
+
+| 变更类型 | 内容 | 说明 |
+|---------|------|------|
+| 🆕 语言模型 | qwen3.8-max-preview | 新旗舰模型，仅 Token Plan 可用，对标 GPT-5.5/Claude Opus 4.7/Gemini 3.1 Pro |
+| 🆕 语言模型 | qwen3.7-plus | 新增推荐模型（1M上下文），能力与成本均衡，完整工具调用支持，适合编程/Agent开发 |
+| 🆕 语言模型 | qwen3.7-flash | 新增快速版（1M上下文），效果接近旗舰但成本更低 |
+| 🆕 语言模型 | qwen-long | 超长上下文模型（1000万Token），适合大体量文档处理 |
+| 🆕 语言模型 | glm-5.2 | 第三方模型升级至 5.2（1M上下文），替代 glm-5.1 |
+| 🆕 语言模型 | MiniMax-M3 | 新增 MiniMax-M3（192k上下文），替代 MiniMax-M2.7 |
+| 🆕 语言模型 | kimi-k2.7-code | 新增 kimi-k2.7-code（256k上下文） |
+| 🆕 语言模型 | deepseek-v4-flash | 新增 deepseek-v4-flash（1M上下文，快速版） |
+| 🔄 图像模型 | qwen-image-3.0-pro | 新增 qwen-image-3.0-pro（邀测中），支持复杂版面生成、小字渲染、多语言字体 |
+| 🔄 图像模型 | qwen-image-2.0-pro-2026-06-22 | 新增版本化快照 |
+| 🔄 图像模型 | qwen-image-max/plus | 去除版本号后缀，变为 qwen-image-max / qwen-image-plus |
+| 🔄 视频模型 | happyhorse-1.1-t2v/i2v/r2v | HappyHorse 从 1.0 升级至 1.1 系列（t2v/i2v/r2v） |
+| 🔄 视频模型 | qwen-image-3.0-pro | 图像生成页面推荐模型表新增 |
+
 ### 🆕 v4.9 变更（2026-06-15）
 
 | 变更类型 | 内容 | 说明 |
@@ -529,6 +550,19 @@ browser_navigate(url) → browser_console("document.querySelector('main').innerT
 ---
 
 ## 🔧 实战经验（从实际更新中积累）
+
+### 2026-07-27 周更发现
+
+1. **qwen3.8-max-preview 新增**：最新旗舰模型，仅 Token Plan 可用，对标 GPT-5.5/Claude Opus 4.7/Gemini 3.1 Pro（高能力档）。
+2. **qwen3.7-plus / qwen3.7-flash 成为推荐主力**：文本生成页面推荐模型表中，qwen3.7-plus（1M上下文）和 qwen3.7-flash（1M上下文）成为编程/Agent开发首选推荐，qwen3.7-max 仍为最强推理能力选项。
+3. **qwen-long 新增**：超长上下文模型（1000万Token/约10本小说），适合大体量文档处理场景。
+4. **第三方模型升级**：glm-5.2 替代 glm-5.1（1M上下文）；MiniMax-M3（192k上下文）替代 MiniMax-M2.7；kimi-k2.7-code（256k上下文）；deepseek-v4-flash（1M上下文）新增。
+5. **qwen-image-3.0-pro 新增（邀测中）**：支持复杂版面生成、小字渲染、多语言字体，文生图和编辑均支持，最大 2048×2048。
+6. **qwen-image-2.0-pro-2026-06-22 新增**：版本化快照模型。
+7. **qwen-image-max / qwen-image-plus 去版本号**：从 qwen-image-max-2025-12-30 变为 qwen-image-max，从 qwen-image-plus-2026-01-09 变为 qwen-image-plus。
+8. **HappyHorse 1.1 系列**：模型列表中 happyhorse-1.1-t2v、happyhorse-1.1-i2v、happyhorse-1.1-r2v 出现，happyhorse-1.0-video-edit 保持。HappyHorse 从 1.0 升级至 1.1。
+9. **wan2.7-image-pro 文生图最高 4K**：从 4096×4096 升级（之前记录为 4K）。
+10. **kimi-k3 新增**：模型列表页出现 kimi/kimi-k3，覆盖理解（文本/图像/视频）场景。
 
 ### 2026-06-15 周更发现
 

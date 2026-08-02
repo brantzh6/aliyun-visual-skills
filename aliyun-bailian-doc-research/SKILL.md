@@ -16,7 +16,7 @@ metadata:
 # 阿里云百炼文档研究 — 抓取与更新指南
 
 **版本**: v5.0
-**更新时间**: 2026-07-27
+**更新时间**: 2026-08-03
 **适用场景**: 抓取阿里云百炼平台最新文档，生成结构化的本地 SKILL.md 文档
 
 ---
@@ -415,6 +415,31 @@ browser_navigate(url) → browser_console("document.querySelector('main').innerT
 
 **总计：约 95+ 个文件**
 
+### 🆕 v5.1 变更（2026-08-03）
+
+| 变更类型 | 内容 | 说明 |
+|---------|------|------|
+| 🆕 模型列表 | kimi/kimi-k3 | 新增 kimi-k3（三方直供），覆盖理解（文本/图像/视频）场景 |
+| 🆕 TTS 推荐 | qwen-audio-3.0-tts-plus | 新增 qwen-audio-3.0-tts-plus（支持 WebSocket/HTTP，声音复刻，指令控制），成为 TTS 首选推荐 |
+| 🆕 TTS 推荐 | qwen-audio-3.0-tts-flash | 新增 qwen-audio-3.0-tts-flash（声音复刻，指令控制） |
+| 🆕 TTS 推荐 | cosyvoice-v3.5-flash | 新增 cosyvoice-v3.5-flash（声音复刻+声音设计，指令控制） |
+| 🆕 TTS 推荐 | cosyvoice-v3-flash | 新增 cosyvoice-v3-flash（声音复刻+声音设计，指令控制） |
+| 🆕 TTS 推荐 | MiniMax/speech-2.8-hd | 新增 MiniMax/speech-2.8-hd 作为 TTS 推荐模型 |
+| 🔄 TTS 页面重组 | TTS 页面全面重组 | 从旧版 CosyVoice/qwen-tts 结构重组为 Qwen-Audio-TTS、CosyVoice、Qwen3-TTS、MiniMax、Qwen-TTS（旧版）五大系列 |
+| 🔄 TTS 页面 | 新增"从闭源模型迁移到百炼"对照表 | ElevenLabs/OpenAI/Google → 百炼模型映射 |
+| 🔄 TTS 页面 | 新增"声音复刻还是声音设计？"决策指南 | 输入方式、效果、适用场景对比 |
+| 🔄 TTS 页面 | 新增 WebSocket vs HTTP 决策指南 | 实时交互 vs 非实时场景选择 |
+| 🔄 TTS 页面 | 新增指令控制功能说明 | 支持自然语言控制语速、情绪和风格 |
+| 🔄 视频生成 | HappyHorse 1.1 新增 480P | HappyHorse 1.1 系列分辨率扩展至 480P/720P/1080P |
+| 🔄 视频生成 | 推荐表新增 timestamped Wan 2.7 模型 | wan2.7-t2v-2026-06-12、wan2.7-i2v-2026-04-25、wan2.7-r2v-2026-06-12 进入推荐表 |
+| 🔄 视频生成 | wan2.7-r2v 更名为 wan2.7-r2v-2026-06-12 | 推荐模型表使用版本化模型名 |
+| 🔄 视频生成 | wan2.7-t2v 新增 wan2.7-t2v-2026-06-12 | 推荐模型表中新增该版本化模型 |
+| 🔄 模型列表页更新日期 | 2026-07-31 14:55:55 | 上次为 2026-07-27 |
+| 🔄 文本生成页更新日期 | 2026-07-25 13:28:38 | 上次为 2026-07-27（无实质变更） |
+| 🔄 图像生成页更新日期 | 2026-07-21 11:27:43 | 无实质变更 |
+| 🔄 视频生成页更新日期 | 2026-07-29 23:46:52 | 上次为 2026-07-27 |
+| 🔄 TTS 页更新日期 | 2026-07-31 17:42:18 | 重大更新 |
+
 ### 🆕 v5.0 变更（2026-07-27）
 
 | 变更类型 | 内容 | 说明 |
@@ -550,6 +575,17 @@ browser_navigate(url) → browser_console("document.querySelector('main').innerT
 ---
 
 ## 🔧 实战经验（从实际更新中积累）
+
+### 2026-08-03 周更发现
+
+1. **TTS 页面重大重组（2026-07-31 更新）**：TTS 页面从旧版 CosyVoice/qwen-tts 结构全面重组为五大系列：Qwen-Audio-TTS、CosyVoice、Qwen3-TTS、MiniMax、Qwen-TTS（旧版）。新增"从闭源模型迁移到百炼"对照表（ElevenLabs/OpenAI/Google → 百炼）、"声音复刻还是声音设计？"决策指南、WebSocket vs HTTP 决策指南、指令控制功能说明。
+2. **qwen-audio-3.0-tts-plus 成为 TTS 首选**：支持 WebSocket/HTTP，声音复刻，指令控制。新增 qwen-audio-3.0-tts-flash（支持声音复刻+指令控制）。
+3. **cosyvoice-v3.5-flash / cosyvoice-v3-flash 新增**：均支持声音复刻+声音设计+指令控制。cosyvoice-v3-plus 仍不支持指令控制。
+4. **MiniMax/speech-2.8-hd 新增为 TTS 推荐**：HTTP API，支持声音复刻。
+5. **HappyHorse 1.1 分辨率扩展至 480P**：t2v/i2v/r2v 均支持 480P/720P/1080P（之前只记录 720P/1080P）。
+6. **视频推荐表新增 timestamped Wan 2.7 模型**：wan2.7-t2v-2026-06-12（自定义音频）、wan2.7-i2v-2026-04-25（首帧/首尾帧/续写）、wan2.7-r2v-2026-06-12（参考图像和视频生视频）进入推荐表。
+7. **kimi-k3 新增到模型列表页**：三方直供，覆盖理解（文本/图像/视频）场景。
+8. **各页面更新日期**：模型列表 2026-07-31、TTS 2026-07-31、视频生成 2026-07-29、图像生成 2026-07-21、文本生成 2026-07-25。
 
 ### 2026-07-27 周更发现
 

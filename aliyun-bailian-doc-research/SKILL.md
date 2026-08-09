@@ -15,8 +15,8 @@ metadata:
 
 # 阿里云百炼文档研究 — 抓取与更新指南
 
-**版本**: v5.0
-**更新时间**: 2026-08-03
+**版本**: v5.2
+**更新时间**: 2026-08-10
 **适用场景**: 抓取阿里云百炼平台最新文档，生成结构化的本地 SKILL.md 文档
 
 ---
@@ -392,7 +392,7 @@ browser_navigate(url) → browser_console("document.querySelector('main').innerT
 
 ---
 
-## 📊 当前文档状态（2026-05-12）
+## 📊 当前文档状态（2026-08-10）
 
 | 类别 | 文件数 | 状态 | 来源 |
 |------|--------|------|------|
@@ -414,6 +414,21 @@ browser_navigate(url) → browser_console("document.querySelector('main').innerT
 | omni | 1 | ✅ | omni/（全模态）|
 
 **总计：约 95+ 个文件**
+
+### 🆕 v5.2 变更（2026-08-10）
+
+| 变更类型 | 内容 | 说明 |
+|---------|------|------|
+| 🔄 模型列表页更新日期 | 2026-08-04 11:31:17 | 上次为 2026-07-31 |
+| 🔄 文本生成页更新日期 | 2026-08-03 09:55:50 | 无实质模型变更 |
+| 🔄 图像生成页更新日期 | 2026-08-05 01:05:02 | 新增 qwen-image-3.0 |
+| 🔄 TTS 页更新日期 | 2026-08-07 22:07:04 | 上次为 2026-07-31（无实质变更） |
+| 🆕 图像模型 | qwen-image-3.0 | 新增 qwen-image-3.0（3.0-pro 的快速版，2048×2048，文生图+编辑） |
+| 🔄 图像模型 | qwen-image-3.0-pro 去邀测 | 从"邀测中"升级为正式推荐模型 |
+| 🔄 文本模型 | deepseek-v4-flash → deepseek-v4-flash-0731 | 模型列表页使用版本化名称 |
+| 🆕 文本模型 | Qwen3-Coder 系列 | 新增 qwen3-coder-plus/flash/next/480b-a35b-instruct/30b-a3b-instruct（1M/256k上下文，编程专用） |
+| 🔄 图像推荐表 | 新增闭源迁移对照 | Nano Banana Pro/GPT Image/Seedream 4.0 → qwen-image-3.0-pro/wan2.7-image-pro |
+| 🔄 图像推荐表 | 平衡档新增 | Imagen 4 Ultra/Midjourney v7 → qwen-image-3.0/wan2.7-image |
 
 ### 🆕 v5.1 变更（2026-08-03）
 
@@ -575,6 +590,15 @@ browser_navigate(url) → browser_console("document.querySelector('main').innerT
 ---
 
 ## 🔧 实战经验（从实际更新中积累）
+
+### 2026-08-10 周更发现
+
+1. **模型列表页更新至 2026-08-04**：deepseek-v4-flash 在模型列表页变为 deepseek-v4-flash-0731（版本化名称），但文本生成详情页仍显示 deepseek-v4-flash。
+2. **图像生成页更新至 2026-08-05**：新增 qwen-image-3.0 模型（3.0-pro 的快速版，2048×2048，文生图+编辑均支持）。qwen-image-3.0-pro 从"邀测中"升级为正式推荐。
+3. **图像推荐表新增闭源迁移对照**：高质量档（Nano Banana Pro、GPT Image、Seedream 4.0 → qwen-image-3.0-pro、wan2.7-image-pro）；平衡档（Imagen 4 Ultra、Midjourney v7 → qwen-image-3.0、wan2.7-image）；快速档（FLUX.2 → z-image-turbo）。
+4. **文本生成页新增 Qwen3-Coder 系列**：qwen3-coder-plus（1M上下文）、qwen3-coder-flash（1M上下文）、qwen3-coder-next（256k）、qwen3-coder-480b-a35b-instruct（256k）、qwen3-coder-30b-a3b-instruct（256k）。编程专用模型，支持思考模式和 Function Calling。
+5. **TTS 页更新至 2026-08-07**：无实质模型变更，页面内容微调。
+6. **视频生成页导航结构不变**：文生视频、图生视频、图生视频-基于首尾帧、图生视频-基于首帧、参考生视频、视频编辑六个子页面。
 
 ### 2026-08-03 周更发现
 
